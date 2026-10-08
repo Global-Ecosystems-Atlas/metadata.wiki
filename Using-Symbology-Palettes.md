@@ -5,9 +5,9 @@ This repo includes pre-built colour palettes for classifying **Global Ecosystems
 ## ArcGIS Pro (.lyrx)
 
 1. Open an ArcGIS palette in GitHub
-   - [EFG palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/arcgis_efg_palette.lyrx)
-   - [Biome palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/arcgis_biome_palette.lyrx)
-   - [Realm palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/arcgis_realm_palette.lyrx)
+   - [EFG palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/latest/arcgis_efg_palette.lyrx)
+   - [Biome palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/latest/arcgis_biome_palette.lyrx)
+   - [Realm palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/latest/arcgis_realm_palette.lyrx)
 2. Click the three dots (⋯) in the top-right corner, and download the `.lyrx` file
 3. Open ArcGIS Pro and load your raster data
 4. Right-click the raster layer in the **Contents** pane and select **Symbology**
@@ -18,9 +18,9 @@ This repo includes pre-built colour palettes for classifying **Global Ecosystems
 ## QGIS (.qml)
 
 1. Open a QGIS palette in GitHub
-   - [EFG palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/qgis_symbology_efg.qml)
-   - [Biome palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/qgis_symbology_biome.qml)
-   - [Realm palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/qgis_symbology_realm.qml)
+   - [EFG palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/latest/qgis_symbology_efg.qml)
+   - [Biome palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/latest/qgis_symbology_biome.qml)
+   - [Realm palette](https://github.com/Global-Ecosystems-Atlas/metadata/blob/main/palettes/latest/qgis_symbology_realm.qml)
 2. Click the three dots (⋯) in the top-right corner, and download the `.qml` file
 3. Open QGIS and load your raster data
 4. Right-click the raster layer in the **Layers** panel and select **Properties**
