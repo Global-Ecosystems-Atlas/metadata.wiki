@@ -1,6 +1,6 @@
 ## Overview
 
-This repo includes pre-built colour palettes for classifying **Global Ecosystems Atlas (GEA)** raster data in both **ArcGIS Pro** (`.lyrx`) and **QGIS** (`.qml`) formats. These palettes live in the [`palettes`](https://github.com/Global-Ecosystems-Atlas/metadata/tree/main/colour_palettes) folder and can be applied to your own GEA raster layers (EFG, Biome, and Realm classifications) to keep symbology consistent across maps and outputs.
+This repository includes pre-built colour palettes for classifying **Global Ecosystems Atlas (GEA)** raster data in both **ArcGIS Pro** (`.lyrx`) and **QGIS** (`.qml`) formats. These palettes live in the [`palettes`](https://github.com/Global-Ecosystems-Atlas/metadata/tree/main/colour_palettes) folder and can be applied to your own GEA raster layers (EFG, Biome, and Realm classifications) to keep symbology consistent across maps and outputs.
 
 ## ArcGIS Pro (.lyrx)
 
